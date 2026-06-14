@@ -1,0 +1,1 @@
+from app.api.v1.startup import router as startup_router

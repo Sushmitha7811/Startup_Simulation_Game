@@ -7,6 +7,10 @@ from alembic import context
 
 from app.database.base import Base
 from app.models.startup import Startup
+from app.models.employee import Employee
+from app.models.product import Product
+from app.models.funding import FundingRound
+from app.models.event import GameEvent
 
 # this is the Alembic Config object, which provides
 # access to the values within the .ini file in use.
